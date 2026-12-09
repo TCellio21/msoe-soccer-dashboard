@@ -1,68 +1,53 @@
-# MSOE men’s soccer dashboard
+# MSOE Men’s Soccer Dashboard
 
-Streamlit displays season records and match results from a Flask API backed by PostgreSQL. The Demo page requests a retrospective match prediction from BigQuery ML.
+Explore the 2025 and 2026 MSOE men’s soccer seasons. Compare players, see who scored in a match, or use the private Google Cloud demo to estimate a team win before kickoff.
 
-## Using the dashboard
+## Run locally
 
-Open **Season overview** for team trends, **Match center** for scores and scorers, or **Players** for cross-season comparisons. On the private GCP deployment, open **Demo** and select a 2026 match to request a live BigQuery ML prediction.
+From the project directory, create a file named `.env` with two values of your choice. Keep it private.
 
-Open **Usage** to see saved Locust median and p95 latency. Enter the deployment’s admin key to see live request counts by endpoint and HTTP status. **Refresh counts** retrieves a new snapshot.
-
-## System architecture
-
-```mermaid
-flowchart TD
-    browser["Browser on your Mac · 127.0.0.1:8502"]
-    subgraph gcp["Google Cloud · msoe-soccer-dashboard"]
-        iap["Identity-Aware Proxy (IAP)"]
-        subgraph vm["Private Compute Engine VM · Docker Compose"]
-            ui["Streamlit dashboard"]
-            api["Flask REST API"]
-            db[("PostgreSQL · matches, pre-match features, usage counts")]
-            stats["Player and match statistics · JSON snapshot in API image"]
-            ui <-->|"HTTP requests and JSON responses"| api
-            api <-->|"Read match data and track requests"| db
-            stats -->|"Season statistics"| api
-        end
-        subgraph bq["BigQuery ML"]
-            data[("Historical match features")]
-            model["Logistic regression · soccer_model.win"]
-            data -.->|"Train on 2024–25 and evaluate on 2026"| model
-        end
-    end
-    browser <-->|"Authenticated SSH tunnel"| iap
-    iap <-->|"SSH on port 22 forwards to VM loopback port 8501"| ui
-    api <-->|"ML.PREDICT with VM service account · returns win probability"| model
+```dotenv
+POSTGRES_PASSWORD=your-local-database-password
+ADMIN_KEY=your-local-admin-key
 ```
 
-When a viewer clicks **Predict**, Streamlit requests a prediction from Flask. Flask reads that match’s pre-kickoff features from PostgreSQL, sends them to the trained BigQuery model, and returns the estimated win probability to Streamlit. Administrators can read the API request counts through the key-protected `GET /admin/usage` endpoint.
-
-## Local installation
-
-From this directory run the following with Docker Compose installed. Generate local secrets once and keep the ignored .env file on the host.
+Start the app with Docker Compose. The repository includes the match data.
 
 ```sh
-test -e .env || (umask 077; { echo "POSTGRES_PASSWORD=$(openssl rand -hex 32)"; echo "ADMIN_KEY=$(openssl rand -hex 32)"; } > .env)
-python3 prepare.py
 docker compose up -d --build
-curl http://localhost:5000/matches
 ```
 
-Open http://localhost:8501. PostgreSQL imports data/features.csv on its first volume initialization. With cloud configuration absent, the Demo request returns HTTP 503 and browsing still uses PostgreSQL. GET /admin/usage requires the X-Admin-Key header and reports calls by Flask route and HTTP status, including prediction failures.
+Open [the dashboard](http://localhost:8501). In **Season overview**, select **Shots** to see how MSOE compared with its opponents each game. Open **Match center** for scorers or **Players** to compare individual season totals. **Usage** shows saved latency measurements. Enter your admin key there for live request counts.
 
-## Data and retrospective design
+## How it works
 
-| Official schedule | Completed rows | Use |
-|---|---:|---|
-| [2024](https://msoeraiders.com/sports/mens-soccer/schedule/2024) | 22 | Train |
-| [2025](https://msoeraiders.com/sports/mens-soccer/schedule/2025?grid=true) | 23 | Train and display |
-| [2026](https://msoeraiders.com/sports/mens-soccer/schedule/2026) | 23 | Evaluate and display |
+Streamlit requests data from a Flask REST API. PostgreSQL stores match results and usage counts. A JSON file supplies player and team statistics. On Google Cloud, the same containers run on a private Compute Engine VM. Its service account connects the **Demo** page to BigQuery ML for predictions.
 
-All 68 scored fixtures from these schedules are included, with zero excluded records. Match dates are unique in this snapshot and serve as IDs. The score is MSOE goals first. Include conference and NCAA postseason games. Count overtime goals, treat a tied match decided on penalties as a draw, and omit shootout kicks from both goal totals. Win is 1 when MSOE scores more goals and otherwise 0. Home, away and neutral describe the match site.
+| GET endpoint | What it returns |
+|---|---|
+| `/matches` | Match dates, opponents and scores |
+| `/seasons/{season}/statistics` | Team and player statistics for one season |
+| `/matches/{match_id}/prediction` | Estimated MSOE win probability for a 2026 match |
+| `/admin/usage` | Request counts by endpoint and HTTP status; requires the `X-Admin-Key` header |
 
-prepare.py resets form each season. For each match it averages wins, goals for and goals against across up to five previous completed games, then adds the current result to the history for subsequent games. Opening matches have missing numerical form, handled by BigQuery ML’s training-mean imputation. During a held-out season, earlier completed test matches supply information available by kickoff. The model inputs exclude dates, final scores, and the current label during inference.
+Try the API locally with `curl http://localhost:5000/seasons/2026/statistics`. For a cloud demo, select the Nebraska Wesleyan match on September 11, 2026 and click **Predict**. The model estimated a **53%** chance of an MSOE win. MSOE won **2–0**.
 
-## Private GCP deployment and evaluation
+## Results
+
+- **Model:** BigQuery ML trained a logistic regression on 45 matches from 2024–25. It correctly classified **15 of 23** matches in 2026 (65.2%). Always predicting a win got **14 of 23** right (60.9%). The model’s log loss was slightly worse than the constant-probability baseline (0.685 vs. 0.671). One match changes accuracy by 4.35 percentage points on this small test set. [Evaluation output](results/evaluation.json)
+- **Performance:** At 30 simulated users, the regular API handled **42.7 requests/second**, with **160 ms p95 latency** and zero recorded failures. Three separate prediction requests took **0.86–2.11 seconds**. [Load-test results](results/api-30_stats.csv) · [Prediction timings](results/prediction-timings.txt)
+
+<details>
+<summary>Data sources and prediction features</summary>
+
+The dataset includes all completed fixtures from the official MSOE schedules: [2024 (22)](https://msoeraiders.com/sports/mens-soccer/schedule/2024), [2025 (23)](https://msoeraiders.com/sports/mens-soccer/schedule/2025?grid=true) and [2026 (23)](https://msoeraiders.com/sports/mens-soccer/schedule/2026). No completed records were excluded. Postseason matches and overtime goals count. A tie decided by penalties is a draw, with shootout kicks excluded.
+
+A win is labeled 1 and a draw or loss is labeled 0. Features include venue and averages for wins, goals scored and goals conceded over up to five earlier games that season. The first match has missing form values, which BigQuery ML imputes. [Feature preparation](prepare.py) · [Training SQL](sql/train.sql) · [Evaluation SQL](sql/evaluate.sql)
+
+</details>
+
+<details>
+<summary>Private Google Cloud setup, training and demo commands</summary>
 
 The deployment project is `msoe-soccer-dashboard`. Billable operations require approval. Use an operator identity for provisioning and training. The runtime identity needs project-level bigquery.jobs.create and dataset-scoped bigquery.models.getData on soccer_model, which contains only the deployed model. Grant these via custom roles. The app passes four scalar parameters and needs no access to soccer_data. Attach the service account to the VM with cloud-platform OAuth scope and use Application Default Credentials. [BigQuery ML permissions](https://docs.cloud.google.com/bigquery/docs/access-control)
 
@@ -100,7 +85,7 @@ gcloud compute firewall-rules create soccer-iap-ssh --network=soccer-private --a
 gcloud compute instances create soccer-dashboard --zone=us-central1-a --subnet=soccer-central --no-address --machine-type=e2-medium --service-account="$SA" --scopes=cloud-platform --image-family=cos-stable --image-project=cos-cloud --tags=soccer-iap --boot-disk-size=15GB --metadata=block-project-ssh-keys=TRUE
 ```
 
-The VM runs the same compose.yaml with compose.gce.yaml to select the prebuilt image and restart containers on boot. For a fresh deployment, build soccer-gce-app:v1 for linux/amd64, pull postgres:16 and locustio/locust:2.32.10 for that platform, and create a docker save archive. In this deployment the VM fetched that archive via Private Google Access from a temporary private regional bucket with object-viewer access for the runtime identity. The archive and the Linux x86_64 Compose v2 standalone binary were SHA-256 verified. Transfer the Compose binary, both Compose files, dashboard.py, init.sql, data/, locustfile.py and results/api-*_stats.csv to the VM. Preserve the results/ directory for the Usage page. On the VM, docker load the image archive, install the Compose binary at /var/lib/docker/soccer-compose, and generate the ignored .env as described above with GOOGLE_CLOUD_PROJECT=msoe-soccer-dashboard. From the transferred project directory run:
+The VM runs the same compose.yaml with compose.gce.yaml to select the prebuilt image and restart containers on boot. For a fresh deployment, build soccer-gce-app:v1 for linux/amd64, pull postgres:16 and locustio/locust:2.32.10 for that platform, and create a docker save archive. In this deployment the VM fetched that archive via Private Google Access from a temporary private regional bucket with object-viewer access for the runtime identity. The archive and the Linux x86_64 Compose v2 standalone binary were SHA-256 verified. Transfer the Compose binary, both Compose files, dashboard.py, init.sql, data/, locustfile.py and results/api-*_stats.csv to the VM. Preserve the results/ directory for the Usage page. On the VM, docker load the image archive, install the Compose binary at /var/lib/docker/soccer-compose, and create a private .env with POSTGRES_PASSWORD, ADMIN_KEY and GOOGLE_CLOUD_PROJECT=msoe-soccer-dashboard. From the transferred project directory run:
 
 ```sh
 sudo /var/lib/docker/soccer-compose -p soccer -f compose.yaml -f compose.gce.yaml up -d --no-build --pull never
@@ -115,65 +100,4 @@ gcloud compute ssh soccer-dashboard --project=msoe-soccer-dashboard --zone=us-ce
 
 After a demo, stop the VM with `gcloud compute instances stop soccer-dashboard --project=msoe-soccer-dashboard --zone=us-central1-a`. Stopping the VM ends running compute charges. The boot disk, datasets and model are retained.
 
-## Demo and performance evidence
-
-Open Demo, select the 2026-09-11 match against Nebraska Wesleyan, and click Predict. Streamlit calls Flask, which submits ML.PREDICT, extracts the probability for label 1 and returns JSON with match_id and win_probability. The page displays the returned percentage beside the actual 2–0 win. To exercise the same route directly on the VM:
-
-```sh
-curl -sS -w '\nHTTP %{http_code}, %{time_total} s\n' http://localhost:5000/matches/2026-09-11/prediction
-```
-
-Time several individual predictions this way and record status, elapsed seconds and whether BigQuery served cached results if known. Keep these timings separate from regular API traffic. With Locust installed on the load generator and the API reachable via loopback or SSH forwarding, use:
-
-```sh
-for users in 1 10 30; do
-  locust --headless -f locustfile.py --host http://localhost:5000 -u "$users" -r 5 -t 60s --csv "results/api-$users"
-done
-```
-
-Report users, request count, throughput, failures, median and p95 latency, and where the generator ran. Capture the Demo and usage endpoint after a successful prediction.
-
-## Results
-
-The training set contains 26 wins in 45 matches. Predicting the training majority (win) scores 14/23 or 60.87% accuracy on 2026. Predicting a constant 26/45 win probability yields held-out log loss 0.671302. BigQuery ML evaluated the trained logistic regression on all 23 held-out matches. It classified 15 correctly (65.22%), one more than the training-majority baseline. Its log loss was 0.684621, worse than 0.671302 for the constant training probability. This small sample gives little precision: one match changes accuracy by 4.35 percentage points. [Actual BigQuery evaluation output](results/evaluation.json).
-
-### Verified private demo
-
-On the GCE VM, the Demo button sent GET /matches/2026-09-11/prediction from Streamlit to Flask. Flask used the attached service account to run ML.PREDICT in BigQuery. The browser displayed **53.0%** beside **Win 2–0** against Nebraska Wesleyan. The API returned `{"match_id":"2026-09-11","win_probability":0.5302333257086336}`.
-
-### Regular API load and prediction latency
-
-Locust ran on the same e2-medium VM as the application. Each 60-second stage mixed GET /matches and GET /seasons/2026/statistics, with a 0.2–1 second simulated wait and a ramp of 5 users per second. The timings include application and database work over VM loopback. The generator shared CPU with the services. Values below are the last saved Locust statistics CSV samples in each stage.
-
-| Users | Requests | Failures | Requests/s | Median ms | p95 ms |
-|---:|---:|---:|---:|---:|---:|
-| 1 | 94 | 0 | 1.60 | 24 | 41 |
-| 10 | 937 | 0 | 15.86 | 29 | 58 |
-| 30 | 2528 | 0 | 42.71 | 57 | 160 |
-
-Three separate live prediction calls took 2.114 s, 1.294 s and 0.857 s. All returned HTTP 200. This is a three-request timing sample. Cache status was not recorded. [Individual prediction timings](results/prediction-timings.txt) · [Admin counters](results/admin-usage.json).
-
-## Application and API
-
-Streamlit is the consuming application. Its Python server makes HTTP GET requests over the private Compose network to Flask at http://api:5000 and renders the JSON responses. PostgreSQL stores match results, pre-kickoff features and usage counters. Flask also serves the versioned official statistics snapshot bundled with its image. This is a request/response REST application. The soccer stack has no Kafka dependency.
-
-| REST endpoint | Consumer and behavior |
-|---|---|
-| GET /matches | Dashboard and Demo load the two visible seasons for selection, records and results. |
-| GET /seasons/2026/statistics | Season overview, Match center and Players read team comparisons, scoring entries and individual season totals. The Players page requests both seasons. Unknown seasons return 404. |
-| GET /matches/2026-09-11/prediction | The Demo Predict button requests BigQuery ML inference on pre-kickoff features. |
-| GET /admin/usage | An administrator supplies X-Admin-Key to read persistent counts grouped by route template and status code. Flask increments a counter after each matched request, including denied admin requests and unavailable predictions. The current admin read appears in the next snapshot. |
-
-For example, from the VM or local Docker host:
-
-```sh
-curl http://localhost:5000/seasons/2026/statistics
-. ./.env
-curl -H "X-Admin-Key: $ADMIN_KEY" http://localhost:5000/admin/usage
-```
-
-### Statistics collection
-
-The original match ledger is a frozen schedule extract. Run collect_stats.py with requests and beautifulsoup4 installed to refresh data/statistics.json, then rebuild the API image. The collector validates all scores and dates against the match ledger before replacing the snapshot. It reads official cumulative statistics for both dashboard seasons and checks linked box scores for team foul totals. Player statistics are season aggregates. Scoring entries preserve the published scorer and assist text. Fouls are available for both seasons in aggregate. Match-level fields appear only when available. Possession percentages are unavailable in the imported tables. These post-match statistics are for exploration and are excluded from ML inputs.
-
-Sources: [2025 MSOE statistics](https://msoeraiders.com/sports/mens-soccer/stats/2025) and [2026 MSOE statistics](https://msoeraiders.com/sports/mens-soccer/stats/2026).
+</details>
