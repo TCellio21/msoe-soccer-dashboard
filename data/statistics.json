@@ -1,0 +1,2265 @@
+{
+  "2025": {
+    "season_fouls": [
+      246,
+      239
+    ],
+    "source": "https://msoeraiders.com/sports/mens-soccer/stats/2025",
+    "players": [
+      {
+        "Player": "Picha, Nico",
+        "Games": 19,
+        "Starts": 19,
+        "Minutes": 1178,
+        "Goals": 12,
+        "Assists": 5,
+        "Points": 29,
+        "Shots": 48,
+        "On target": 30
+      },
+      {
+        "Player": "Useni, Ditar",
+        "Games": 22,
+        "Starts": 22,
+        "Minutes": 1223,
+        "Goals": 8,
+        "Assists": 5,
+        "Points": 21,
+        "Shots": 39,
+        "On target": 21
+      },
+      {
+        "Player": "Manchado, Adrian",
+        "Games": 23,
+        "Starts": 23,
+        "Minutes": 1593,
+        "Goals": 8,
+        "Assists": 3,
+        "Points": 19,
+        "Shots": 35,
+        "On target": 20
+      },
+      {
+        "Player": "Ladd, Lachlan",
+        "Games": 23,
+        "Starts": 9,
+        "Minutes": 916,
+        "Goals": 4,
+        "Assists": 4,
+        "Points": 12,
+        "Shots": 28,
+        "On target": 15
+      },
+      {
+        "Player": "Loduca, Joey",
+        "Games": 19,
+        "Starts": 0,
+        "Minutes": 370,
+        "Goals": 5,
+        "Assists": 0,
+        "Points": 10,
+        "Shots": 18,
+        "On target": 13
+      },
+      {
+        "Player": "Silvestri, Charlie",
+        "Games": 11,
+        "Starts": 0,
+        "Minutes": 199,
+        "Goals": 2,
+        "Assists": 4,
+        "Points": 8,
+        "Shots": 7,
+        "On target": 3
+      },
+      {
+        "Player": "Cellio, Tanner",
+        "Games": 23,
+        "Starts": 23,
+        "Minutes": 1688,
+        "Goals": 3,
+        "Assists": 1,
+        "Points": 7,
+        "Shots": 32,
+        "On target": 11
+      },
+      {
+        "Player": "Gonzalo, Diego",
+        "Games": 13,
+        "Starts": 1,
+        "Minutes": 235,
+        "Goals": 2,
+        "Assists": 3,
+        "Points": 7,
+        "Shots": 4,
+        "On target": 2
+      },
+      {
+        "Player": "Rohrman, Michael",
+        "Games": 18,
+        "Starts": 17,
+        "Minutes": 1091,
+        "Goals": 1,
+        "Assists": 4,
+        "Points": 6,
+        "Shots": 13,
+        "On target": 4
+      },
+      {
+        "Player": "Roth, Braeden",
+        "Games": 23,
+        "Starts": 4,
+        "Minutes": 909,
+        "Goals": 0,
+        "Assists": 6,
+        "Points": 6,
+        "Shots": 9,
+        "On target": 5
+      },
+      {
+        "Player": "Thomas, Steven",
+        "Games": 23,
+        "Starts": 5,
+        "Minutes": 836,
+        "Goals": 2,
+        "Assists": 2,
+        "Points": 6,
+        "Shots": 29,
+        "On target": 10
+      },
+      {
+        "Player": "Escobar, Juan Pablo",
+        "Games": 21,
+        "Starts": 9,
+        "Minutes": 570,
+        "Goals": 2,
+        "Assists": 1,
+        "Points": 5,
+        "Shots": 7,
+        "On target": 4
+      },
+      {
+        "Player": "Gendrich, Owen",
+        "Games": 23,
+        "Starts": 3,
+        "Minutes": 704,
+        "Goals": 2,
+        "Assists": 1,
+        "Points": 5,
+        "Shots": 14,
+        "On target": 5
+      },
+      {
+        "Player": "Aranda, Danny",
+        "Games": 21,
+        "Starts": 21,
+        "Minutes": 1370,
+        "Goals": 1,
+        "Assists": 2,
+        "Points": 4,
+        "Shots": 6,
+        "On target": 1
+      },
+      {
+        "Player": "Lamb, Alex",
+        "Games": 21,
+        "Starts": 14,
+        "Minutes": 1260,
+        "Goals": 2,
+        "Assists": 0,
+        "Points": 4,
+        "Shots": 6,
+        "On target": 2
+      },
+      {
+        "Player": "Bova, Enzo",
+        "Games": 5,
+        "Starts": 0,
+        "Minutes": 75,
+        "Goals": 1,
+        "Assists": 1,
+        "Points": 3,
+        "Shots": 5,
+        "On target": 4
+      },
+      {
+        "Player": "Smith, Braedon",
+        "Games": 22,
+        "Starts": 1,
+        "Minutes": 621,
+        "Goals": 1,
+        "Assists": 1,
+        "Points": 3,
+        "Shots": 14,
+        "On target": 5
+      },
+      {
+        "Player": "Aniecko, Filip",
+        "Games": 14,
+        "Starts": 0,
+        "Minutes": 231,
+        "Goals": 0,
+        "Assists": 2,
+        "Points": 2,
+        "Shots": 1,
+        "On target": 0
+      },
+      {
+        "Player": "Killen, Austin",
+        "Games": 19,
+        "Starts": 19,
+        "Minutes": 1081,
+        "Goals": 1,
+        "Assists": 0,
+        "Points": 2,
+        "Shots": 4,
+        "On target": 1
+      },
+      {
+        "Player": "Weishaar, Landon",
+        "Games": 11,
+        "Starts": 0,
+        "Minutes": 139,
+        "Goals": 1,
+        "Assists": 0,
+        "Points": 2,
+        "Shots": 5,
+        "On target": 1
+      },
+      {
+        "Player": "Wright, Wylie",
+        "Games": 17,
+        "Starts": 4,
+        "Minutes": 688,
+        "Goals": 1,
+        "Assists": 0,
+        "Points": 2,
+        "Shots": 3,
+        "On target": 2
+      },
+      {
+        "Player": "Sarvan, Irfan",
+        "Games": 13,
+        "Starts": 3,
+        "Minutes": 465,
+        "Goals": 0,
+        "Assists": 1,
+        "Points": 1,
+        "Shots": 2,
+        "On target": 0
+      },
+      {
+        "Player": "Dershem, Christian",
+        "Games": 9,
+        "Starts": 3,
+        "Minutes": 461,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Frea, Chase",
+        "Games": 12,
+        "Starts": 8,
+        "Minutes": 631,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 3,
+        "On target": 1
+      },
+      {
+        "Player": "Gendrich, Nate",
+        "Games": 19,
+        "Starts": 2,
+        "Minutes": 484,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 4,
+        "On target": 3
+      },
+      {
+        "Player": "Harris, Asher",
+        "Games": 16,
+        "Starts": 16,
+        "Minutes": 1288,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Heath, Aden",
+        "Games": 5,
+        "Starts": 0,
+        "Minutes": 54,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Kiger, Erik",
+        "Games": 10,
+        "Starts": 0,
+        "Minutes": 100,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Moore, Joey",
+        "Games": 11,
+        "Starts": 4,
+        "Minutes": 267,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Pacetti, Owen",
+        "Games": 15,
+        "Starts": 1,
+        "Minutes": 285,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 1,
+        "On target": 0
+      },
+      {
+        "Player": "Rush, Emerson",
+        "Games": 10,
+        "Starts": 0,
+        "Minutes": 146,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 2,
+        "On target": 2
+      },
+      {
+        "Player": "Shenouda, Jeremiah",
+        "Games": 4,
+        "Starts": 0,
+        "Minutes": 40,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Yehle, Peter",
+        "Games": 23,
+        "Starts": 22,
+        "Minutes": 1572,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 1,
+        "On target": 1
+      }
+    ],
+    "matches": {
+      "2025-08-29": {
+        "stats": {
+          "Goals": [
+            5,
+            1
+          ],
+          "Shots": [
+            12,
+            8
+          ],
+          "On target": [
+            9,
+            5
+          ],
+          "Corners": [
+            3,
+            5
+          ],
+          "Yellow cards": [
+            1,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15517&path=msoc",
+        "scoring": [
+          "Adrian Manchado (1) (Michael Rohrman)",
+          "Nico Picha (2) (Michael Rohrman)",
+          "Ditar Useni (1) (Steven Thomas)",
+          "Lachlan Ladd (1)",
+          "Nico Picha (2)"
+        ]
+      },
+      "2025-08-30": {
+        "stats": {
+          "Goals": [
+            1,
+            0
+          ],
+          "Shots": [
+            4,
+            19
+          ],
+          "On target": [
+            4,
+            5
+          ],
+          "Corners": [
+            6,
+            9
+          ],
+          "Yellow cards": [
+            1,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15518&path=msoc",
+        "scoring": [
+          "Nico Picha (1)"
+        ]
+      },
+      "2025-09-04": {
+        "stats": {
+          "Goals": [
+            1,
+            1
+          ],
+          "Shots": [
+            11,
+            9
+          ],
+          "On target": [
+            1,
+            6
+          ],
+          "Corners": [
+            4,
+            2
+          ],
+          "Yellow cards": [
+            2,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15519&path=msoc",
+        "scoring": [
+          "Austin Killen (0)"
+        ]
+      },
+      "2025-09-06": {
+        "stats": {
+          "Goals": [
+            0,
+            1
+          ],
+          "Shots": [
+            8,
+            16
+          ],
+          "On target": [
+            2,
+            5
+          ],
+          "Corners": [
+            3,
+            9
+          ],
+          "Yellow cards": [
+            0,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15520&path=msoc",
+        "scoring": []
+      },
+      "2025-09-10": {
+        "stats": {
+          "Goals": [
+            0,
+            2
+          ],
+          "Shots": [
+            9,
+            8
+          ],
+          "On target": [
+            5,
+            4
+          ],
+          "Corners": [
+            8,
+            2
+          ],
+          "Yellow cards": [
+            1,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15521&path=msoc",
+        "scoring": []
+      },
+      "2025-09-13": {
+        "stats": {
+          "Goals": [
+            2,
+            1
+          ],
+          "Shots": [
+            7,
+            14
+          ],
+          "On target": [
+            1,
+            5
+          ],
+          "Corners": [
+            3,
+            4
+          ],
+          "Yellow cards": [
+            2,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15522&path=msoc",
+        "scoring": [
+          "Adrian Manchado (2)",
+          "0 (0)"
+        ]
+      },
+      "2025-09-17": {
+        "stats": {
+          "Goals": [
+            3,
+            0
+          ],
+          "Shots": [
+            19,
+            1
+          ],
+          "On target": [
+            7,
+            0
+          ],
+          "Corners": [
+            6,
+            1
+          ],
+          "Yellow cards": [
+            0,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15523&path=msoc",
+        "scoring": [
+          "Lachlan Ladd (2)",
+          "Ditar Useni (2)",
+          "Nico Picha (4)"
+        ]
+      },
+      "2025-09-21": {
+        "stats": {
+          "Goals": [
+            6,
+            0
+          ],
+          "Shots": [
+            33,
+            1
+          ],
+          "On target": [
+            15,
+            1
+          ],
+          "Corners": [
+            9,
+            2
+          ],
+          "Yellow cards": [
+            0,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15524&path=msoc",
+        "scoring": [
+          "Nico Picha (5) (Ditar Useni)",
+          "Tanner Cellio (1)",
+          "Ditar Useni (3) (Braedon Smith)",
+          "Steven Thomas (1) (Charlie Silvestri)",
+          "Enzo Bova (1) (Charlie Silvestri , Diego Gonzalo)",
+          "Charlie Silvestri (1) (Enzo Bova)"
+        ]
+      },
+      "2025-09-24": {
+        "stats": {
+          "Goals": [
+            1,
+            2
+          ],
+          "Shots": [
+            21,
+            13
+          ],
+          "On target": [
+            11,
+            5
+          ],
+          "Corners": [
+            4,
+            4
+          ],
+          "Yellow cards": [
+            1,
+            4
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15525&path=msoc",
+        "scoring": [
+          "Steven Thomas (2) (Ditar Useni)"
+        ]
+      },
+      "2025-09-27": {
+        "stats": {
+          "Goals": [
+            1,
+            1
+          ],
+          "Shots": [
+            16,
+            14
+          ],
+          "On target": [
+            5,
+            5
+          ],
+          "Corners": [
+            7,
+            5
+          ],
+          "Yellow cards": [
+            0,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15526&path=msoc",
+        "scoring": [
+          "Nico Picha (6)"
+        ]
+      },
+      "2025-10-01": {
+        "stats": {
+          "Goals": [
+            3,
+            0
+          ],
+          "Shots": [
+            24,
+            4
+          ],
+          "On target": [
+            12,
+            1
+          ],
+          "Corners": [
+            7,
+            2
+          ],
+          "Yellow cards": [
+            1,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15527&path=msoc",
+        "scoring": [
+          "Nico Picha (7)",
+          "Adrian Manchado (4) (Braedan Roth)",
+          "Adrian Manchado (4) (Lachlan Ladd)"
+        ]
+      },
+      "2025-10-04": {
+        "stats": {
+          "Goals": [
+            6,
+            3
+          ],
+          "Shots": [
+            21,
+            6
+          ],
+          "On target": [
+            15,
+            5
+          ],
+          "Corners": [
+            7,
+            0
+          ],
+          "Yellow cards": [
+            0,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15528&path=msoc",
+        "scoring": [
+          "Adrian Manchado (5) (Ditar Useni)",
+          "Ditar Useni (4)",
+          "Lachlan Ladd (3)",
+          "Joey Loduca (2) (Filip Aniecko)",
+          "Joey Loduca (2) (Steven Thomas)",
+          "Nico Picha (8)"
+        ]
+      },
+      "2025-10-08": {
+        "stats": {
+          "Goals": [
+            6,
+            0
+          ],
+          "Shots": [
+            25,
+            3
+          ],
+          "On target": [
+            19,
+            1
+          ],
+          "Corners": [
+            11,
+            1
+          ],
+          "Yellow cards": [
+            0,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15529&path=msoc",
+        "scoring": [
+          "Adrian Manchado (7) (Nico Picha)",
+          "Adrian Manchado (7) (Danny Aranda)",
+          "Ditar Useni (5) (Adrian Manchado)",
+          "Juan Pablo Escobar (2) (Ditar Useni)",
+          "Juan Pablo Escobar (2)",
+          "Joey Loduca (3) (Nico Picha)"
+        ]
+      },
+      "2025-10-11": {
+        "stats": {
+          "Goals": [
+            6,
+            1
+          ],
+          "Shots": [
+            11,
+            6
+          ],
+          "On target": [
+            8,
+            1
+          ],
+          "Corners": [
+            5,
+            3
+          ],
+          "Yellow cards": [
+            1,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15530&path=msoc",
+        "scoring": [
+          "0 (0)",
+          "Diego Gonzalo (1) (Braedan Roth)",
+          "Ditar Useni (6) (Danny Aranda , Diego Gonzalo)",
+          "Alex Lamb (1) (Michael Rohrman)",
+          "Braedon Smith (1) (Charlie Silvestri)",
+          "Joey Loduca (4)"
+        ]
+      },
+      "2025-10-15": {
+        "stats": {
+          "Goals": [
+            6,
+            0
+          ],
+          "Shots": [
+            24,
+            5
+          ],
+          "On target": [
+            11,
+            4
+          ],
+          "Corners": [
+            10,
+            0
+          ],
+          "Yellow cards": [
+            0,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15531&path=msoc",
+        "scoring": [
+          "Ditar Useni (7) (Juan Pablo Escobar)",
+          "Alex Lamb (2) (Lachlan Ladd , Michael Rohrman)",
+          "Michael Rohrman (1) (Adrian Manchado)",
+          "Adrian Manchado (8) (Diego Gonzalo , Ditar Useni)",
+          "Landon Weishaar (1) (Irfan Sarvan)",
+          "Charlie Silvestri (2) (Filip Aniecko)"
+        ]
+      },
+      "2025-10-18": {
+        "stats": {
+          "Goals": [
+            0,
+            1
+          ],
+          "Shots": [
+            13,
+            12
+          ],
+          "On target": [
+            4,
+            5
+          ],
+          "Corners": [
+            8,
+            6
+          ],
+          "Yellow cards": [
+            1,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15532&path=msoc",
+        "scoring": []
+      },
+      "2025-10-21": {
+        "stats": {
+          "Goals": [
+            1,
+            1
+          ],
+          "Shots": [
+            4,
+            13
+          ],
+          "On target": [
+            1,
+            3
+          ],
+          "Corners": [
+            7,
+            8
+          ],
+          "Yellow cards": [
+            5,
+            4
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15533&path=msoc",
+        "scoring": [
+          "Nico Picha (9)"
+        ]
+      },
+      "2025-10-25": {
+        "stats": {
+          "Goals": [
+            6,
+            0
+          ],
+          "Shots": [
+            22,
+            3
+          ],
+          "On target": [
+            14,
+            1
+          ],
+          "Corners": [
+            7,
+            0
+          ],
+          "Yellow cards": [
+            0,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15534&path=msoc",
+        "scoring": [
+          "Tanner Cellio (3) (Braedan Roth)",
+          "Tanner Cellio (3) (Owen Gendrich , Nico Picha)",
+          "Owen Gendrich (2) (Braedan Roth)",
+          "Diego Gonzalo (2) (Lachlan Ladd)",
+          "Owen Gendrich (2) (Braedan Roth)",
+          "Wylie Wright (1) (Charlie Silvestri)"
+        ]
+      },
+      "2025-10-29": {
+        "stats": {
+          "Goals": [
+            0,
+            1
+          ],
+          "Shots": [
+            11,
+            5
+          ],
+          "On target": [
+            3,
+            3
+          ],
+          "Corners": [
+            5,
+            4
+          ],
+          "Yellow cards": [
+            0,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15535&path=msoc",
+        "scoring": []
+      },
+      "2025-11-01": {
+        "stats": {
+          "Goals": [
+            3,
+            0
+          ],
+          "Shots": [
+            17,
+            11
+          ],
+          "On target": [
+            7,
+            6
+          ],
+          "Corners": [
+            6,
+            4
+          ],
+          "Yellow cards": [
+            2,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15843&path=msoc",
+        "scoring": [
+          "Ditar Useni (8)",
+          "Nico Picha (11)",
+          "Nico Picha (11) (Adrian Manchado)"
+        ]
+      },
+      "2025-11-04": {
+        "stats": {
+          "Goals": [
+            2,
+            0
+          ],
+          "Shots": [
+            9,
+            20
+          ],
+          "On target": [
+            5,
+            9
+          ],
+          "Corners": [
+            3,
+            4
+          ],
+          "Yellow cards": [
+            3,
+            3
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15846&path=msoc",
+        "scoring": [
+          "Lachlan Ladd (4) (Tanner Cellio)",
+          "Danny Aranda (1) (Nico Picha)"
+        ]
+      },
+      "2025-11-07": {
+        "stats": {
+          "Goals": [
+            1,
+            0
+          ],
+          "Shots": [
+            12,
+            11
+          ],
+          "On target": [
+            4,
+            4
+          ],
+          "Corners": [
+            7,
+            2
+          ],
+          "Yellow cards": [
+            0,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15848&path=msoc",
+        "scoring": [
+          "Nico Picha (12) (Lachlan Ladd)"
+        ]
+      },
+      "2025-11-15": {
+        "stats": {
+          "Goals": [
+            1,
+            3
+          ],
+          "Shots": [
+            8,
+            14
+          ],
+          "On target": [
+            4,
+            7
+          ],
+          "Corners": [
+            7,
+            5
+          ],
+          "Yellow cards": [
+            1,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=15867&path=msoc",
+        "scoring": [
+          "Joey Loduca (5) (Braedan Roth , Nico Picha)"
+        ]
+      }
+    }
+  },
+  "2026": {
+    "season_fouls": [
+      286,
+      264
+    ],
+    "source": "https://msoeraiders.com/sports/mens-soccer/stats/2026",
+    "players": [
+      {
+        "Player": "Picha, Nico",
+        "Games": 19,
+        "Starts": 19,
+        "Minutes": 1297,
+        "Goals": 9,
+        "Assists": 2,
+        "Points": 20,
+        "Shots": 65,
+        "On target": 22
+      },
+      {
+        "Player": "Ladd, Lachlan",
+        "Games": 22,
+        "Starts": 2,
+        "Minutes": 838,
+        "Goals": 8,
+        "Assists": 2,
+        "Points": 18,
+        "Shots": 22,
+        "On target": 12
+      },
+      {
+        "Player": "Aniecko, Filip",
+        "Games": 23,
+        "Starts": 22,
+        "Minutes": 1430,
+        "Goals": 2,
+        "Assists": 9,
+        "Points": 13,
+        "Shots": 17,
+        "On target": 11
+      },
+      {
+        "Player": "Calderon, Andrew",
+        "Games": 22,
+        "Starts": 21,
+        "Minutes": 1502,
+        "Goals": 6,
+        "Assists": 0,
+        "Points": 12,
+        "Shots": 29,
+        "On target": 12
+      },
+      {
+        "Player": "Gonzalo, Diego",
+        "Games": 23,
+        "Starts": 12,
+        "Minutes": 1093,
+        "Goals": 4,
+        "Assists": 4,
+        "Points": 12,
+        "Shots": 29,
+        "On target": 13
+      },
+      {
+        "Player": "Useni, Ditar",
+        "Games": 21,
+        "Starts": 21,
+        "Minutes": 1267,
+        "Goals": 3,
+        "Assists": 3,
+        "Points": 9,
+        "Shots": 51,
+        "On target": 17
+      },
+      {
+        "Player": "Thomas, Steven",
+        "Games": 22,
+        "Starts": 22,
+        "Minutes": 884,
+        "Goals": 2,
+        "Assists": 3,
+        "Points": 7,
+        "Shots": 25,
+        "On target": 10
+      },
+      {
+        "Player": "Escobar, Juan Pablo",
+        "Games": 23,
+        "Starts": 4,
+        "Minutes": 1015,
+        "Goals": 1,
+        "Assists": 4,
+        "Points": 6,
+        "Shots": 7,
+        "On target": 6
+      },
+      {
+        "Player": "Loduca, Joey",
+        "Games": 23,
+        "Starts": 0,
+        "Minutes": 491,
+        "Goals": 3,
+        "Assists": 0,
+        "Points": 6,
+        "Shots": 14,
+        "On target": 11
+      },
+      {
+        "Player": "Pacetti, Owen",
+        "Games": 23,
+        "Starts": 12,
+        "Minutes": 869,
+        "Goals": 2,
+        "Assists": 2,
+        "Points": 6,
+        "Shots": 14,
+        "On target": 6
+      },
+      {
+        "Player": "Gendrich, Nate",
+        "Games": 22,
+        "Starts": 1,
+        "Minutes": 671,
+        "Goals": 1,
+        "Assists": 3,
+        "Points": 5,
+        "Shots": 7,
+        "On target": 4
+      },
+      {
+        "Player": "Peterson, Gunnar",
+        "Games": 23,
+        "Starts": 22,
+        "Minutes": 1281,
+        "Goals": 1,
+        "Assists": 2,
+        "Points": 4,
+        "Shots": 11,
+        "On target": 5
+      },
+      {
+        "Player": "Shenouda, Jeremiah",
+        "Games": 14,
+        "Starts": 1,
+        "Minutes": 266,
+        "Goals": 2,
+        "Assists": 0,
+        "Points": 4,
+        "Shots": 7,
+        "On target": 4
+      },
+      {
+        "Player": "Frea, Chase",
+        "Games": 21,
+        "Starts": 20,
+        "Minutes": 1551,
+        "Goals": 1,
+        "Assists": 1,
+        "Points": 3,
+        "Shots": 6,
+        "On target": 2
+      },
+      {
+        "Player": "Rush, Emerson",
+        "Games": 12,
+        "Starts": 1,
+        "Minutes": 287,
+        "Goals": 0,
+        "Assists": 2,
+        "Points": 2,
+        "Shots": 2,
+        "On target": 1
+      },
+      {
+        "Player": "Smith, Braedon",
+        "Games": 23,
+        "Starts": 0,
+        "Minutes": 607,
+        "Goals": 1,
+        "Assists": 0,
+        "Points": 2,
+        "Shots": 16,
+        "On target": 9
+      },
+      {
+        "Player": "Teetzmann, Joris",
+        "Games": 7,
+        "Starts": 0,
+        "Minutes": 172,
+        "Goals": 1,
+        "Assists": 0,
+        "Points": 2,
+        "Shots": 4,
+        "On target": 3
+      },
+      {
+        "Player": "Clevenstine, Cole",
+        "Games": 18,
+        "Starts": 0,
+        "Minutes": 381,
+        "Goals": 0,
+        "Assists": 1,
+        "Points": 1,
+        "Shots": 1,
+        "On target": 0
+      },
+      {
+        "Player": "Sarvan, Irfan",
+        "Games": 20,
+        "Starts": 20,
+        "Minutes": 1242,
+        "Goals": 0,
+        "Assists": 1,
+        "Points": 1,
+        "Shots": 8,
+        "On target": 0
+      },
+      {
+        "Player": "Delgado, Diego",
+        "Games": 3,
+        "Starts": 1,
+        "Minutes": 22,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 2,
+        "On target": 2
+      },
+      {
+        "Player": "Dershem, Christian",
+        "Games": 22,
+        "Starts": 19,
+        "Minutes": 1737,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Guzinski, Ryan",
+        "Games": 1,
+        "Starts": 0,
+        "Minutes": 15,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Hreska, Pawel",
+        "Games": 1,
+        "Starts": 0,
+        "Minutes": 22,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Kiger, Erik",
+        "Games": 5,
+        "Starts": 0,
+        "Minutes": 82,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 1,
+        "On target": 0
+      },
+      {
+        "Player": "Palikot, Sebastian",
+        "Games": 6,
+        "Starts": 0,
+        "Minutes": 178,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 2,
+        "On target": 1
+      },
+      {
+        "Player": "Quost, Julius",
+        "Games": 4,
+        "Starts": 0,
+        "Minutes": 103,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Schaefer, Dean",
+        "Games": 7,
+        "Starts": 4,
+        "Minutes": 306,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 0,
+        "On target": 0
+      },
+      {
+        "Player": "Silvestri, Charlie",
+        "Games": 10,
+        "Starts": 1,
+        "Minutes": 197,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 4,
+        "On target": 3
+      },
+      {
+        "Player": "Vogt, Bryce",
+        "Games": 18,
+        "Starts": 3,
+        "Minutes": 500,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 3,
+        "On target": 1
+      },
+      {
+        "Player": "Weishaar, Landon",
+        "Games": 13,
+        "Starts": 0,
+        "Minutes": 175,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 2,
+        "On target": 0
+      },
+      {
+        "Player": "Wright, Wylie",
+        "Games": 13,
+        "Starts": 3,
+        "Minutes": 560,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 3,
+        "On target": 0
+      },
+      {
+        "Player": "Yehle, Peter",
+        "Games": 22,
+        "Starts": 22,
+        "Minutes": 1758,
+        "Goals": 0,
+        "Assists": 0,
+        "Points": 0,
+        "Shots": 1,
+        "On target": 0
+      }
+    ],
+    "matches": {
+      "2026-09-01": {
+        "stats": {
+          "Goals": [
+            2,
+            5
+          ],
+          "Shots": [
+            10,
+            17
+          ],
+          "On target": [
+            7,
+            7
+          ],
+          "Corners": [
+            3,
+            7
+          ],
+          "Yellow cards": [
+            3,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16201&path=msoc",
+        "scoring": [
+          "Diego Gonzalo (1) (Nate Gendrich)",
+          "Joey Loduca (1) (Filip Aniecko)"
+        ]
+      },
+      "2026-09-05": {
+        "stats": {
+          "Goals": [
+            0,
+            1
+          ],
+          "Shots": [
+            11,
+            6
+          ],
+          "On target": [
+            3,
+            4
+          ],
+          "Corners": [
+            3,
+            2
+          ],
+          "Yellow cards": [
+            1,
+            4
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16202&path=msoc",
+        "scoring": []
+      },
+      "2026-09-07": {
+        "stats": {
+          "Goals": [
+            0,
+            2
+          ],
+          "Shots": [
+            8,
+            19
+          ],
+          "On target": [
+            1,
+            6
+          ],
+          "Corners": [
+            4,
+            7
+          ],
+          "Yellow cards": [
+            1,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16203&path=msoc",
+        "scoring": []
+      },
+      "2026-09-11": {
+        "stats": {
+          "Goals": [
+            2,
+            0
+          ],
+          "Shots": [
+            7,
+            6
+          ],
+          "On target": [
+            3,
+            3
+          ],
+          "Corners": [
+            5,
+            1
+          ],
+          "Yellow cards": [
+            2,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16204&path=msoc",
+        "scoring": [
+          "Braedon Smith (1) (Lachlan Ladd)",
+          "Nico Picha (1)"
+        ]
+      },
+      "2026-09-13": {
+        "stats": {
+          "Goals": [
+            3,
+            3
+          ],
+          "Shots": [
+            14,
+            12
+          ],
+          "On target": [
+            6,
+            7
+          ],
+          "Corners": [
+            4,
+            5
+          ],
+          "Yellow cards": [
+            1,
+            2
+          ],
+          "Red cards": [
+            0,
+            1
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16205&path=msoc",
+        "scoring": [
+          "Lachlan Ladd (1) (Owen Pacetti)",
+          "Andrew Calderon (1) (Gunnar Peterson)",
+          "Jeremiah Shenouda (1) (Steven Thomas)"
+        ]
+      },
+      "2026-09-16": {
+        "stats": {
+          "Goals": [
+            2,
+            2
+          ],
+          "Shots": [
+            20,
+            10
+          ],
+          "On target": [
+            6,
+            5
+          ],
+          "Corners": [
+            6,
+            0
+          ],
+          "Yellow cards": [
+            1,
+            1
+          ],
+          "Red cards": [
+            1,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16206&path=msoc",
+        "scoring": [
+          "Steven Thomas (1) (Owen Pacetti)",
+          "Ditar Useni (1)"
+        ]
+      },
+      "2026-09-19": {
+        "stats": {
+          "Goals": [
+            3,
+            1
+          ],
+          "Shots": [
+            19,
+            8
+          ],
+          "On target": [
+            12,
+            4
+          ],
+          "Corners": [
+            7,
+            1
+          ],
+          "Yellow cards": [
+            1,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16207&path=msoc",
+        "scoring": [
+          "Andrew Calderon (2) (Juan Pablo Escobar)",
+          "Ditar Useni (2) (Filip Aniecko)",
+          "Joey Loduca (2)"
+        ]
+      },
+      "2026-09-23": {
+        "stats": {
+          "Goals": [
+            3,
+            0
+          ],
+          "Shots": [
+            16,
+            6
+          ],
+          "On target": [
+            6,
+            5
+          ],
+          "Corners": [
+            3,
+            2
+          ],
+          "Yellow cards": [
+            1,
+            3
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16208&path=msoc",
+        "scoring": [
+          "Andrew Calderon (3) (Filip Aniecko)",
+          "Nico Picha (3) (Gunnar Peterson)",
+          "Nico Picha (3)"
+        ]
+      },
+      "2026-09-26": {
+        "stats": {
+          "Goals": [
+            0,
+            1
+          ],
+          "Shots": [
+            6,
+            11
+          ],
+          "On target": [
+            3,
+            4
+          ],
+          "Corners": [
+            2,
+            5
+          ],
+          "Yellow cards": [
+            3,
+            3
+          ],
+          "Red cards": [
+            1,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16209&path=msoc",
+        "scoring": []
+      },
+      "2026-09-30": {
+        "stats": {
+          "Goals": [
+            6,
+            0
+          ],
+          "Shots": [
+            20,
+            7
+          ],
+          "On target": [
+            12,
+            3
+          ],
+          "Corners": [
+            13,
+            5
+          ],
+          "Yellow cards": [
+            0,
+            3
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16210&path=msoc",
+        "scoring": [
+          "Gunnar Peterson (1) (Filip Aniecko)",
+          "Filip Aniecko (1)",
+          "Nico Picha (5) (Irfan Sarvan)",
+          "Diego Gonzalo (2) (Juan Pablo Escobar , Chase Frea)",
+          "Nico Picha (5) (Nate Gendrich)",
+          "Joris Teetzmann (1) (Emerson Rush)"
+        ]
+      },
+      "2026-10-03": {
+        "stats": {
+          "Goals": [
+            1,
+            1
+          ],
+          "Shots": [
+            18,
+            3
+          ],
+          "On target": [
+            8,
+            2
+          ],
+          "Corners": [
+            3,
+            1
+          ],
+          "Yellow cards": [
+            2,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16211&path=msoc",
+        "scoring": [
+          "Nico Picha (6) (Steven Thomas)"
+        ]
+      },
+      "2026-10-07": {
+        "stats": {
+          "Goals": [
+            5,
+            0
+          ],
+          "Shots": [
+            25,
+            3
+          ],
+          "On target": [
+            11,
+            0
+          ],
+          "Corners": [
+            8,
+            2
+          ],
+          "Yellow cards": [
+            0,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16212&path=msoc",
+        "scoring": [
+          "Nico Picha (6)",
+          "Owen Pacetti (1) (Steven Thomas)",
+          "Juan Pablo Escobar (1)",
+          "Andrew Calderon (4) (Emerson Rush)",
+          "Nate Gendrich (0)"
+        ]
+      },
+      "2026-10-10": {
+        "stats": {
+          "Goals": [
+            2,
+            0
+          ],
+          "Shots": [
+            24,
+            6
+          ],
+          "On target": [
+            11,
+            4
+          ],
+          "Corners": [
+            11,
+            1
+          ],
+          "Yellow cards": [
+            0,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16213&path=msoc",
+        "scoring": [
+          "Lachlan Ladd (2) (Diego Gonzalo)",
+          "Chase Frea (1) (Ditar Useni)"
+        ]
+      },
+      "2026-10-14": {
+        "stats": {
+          "Goals": [
+            3,
+            2
+          ],
+          "Shots": [
+            12,
+            4
+          ],
+          "On target": [
+            5,
+            3
+          ],
+          "Corners": [
+            2,
+            4
+          ],
+          "Yellow cards": [
+            3,
+            4
+          ],
+          "Red cards": [
+            0,
+            1
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16214&path=msoc",
+        "scoring": [
+          "Lachlan Ladd (4) (Cole Clevenstine)",
+          "Diego Gonzalo (3) (Filip Aniecko)",
+          "Lachlan Ladd (4) (Nate Gendrich)"
+        ]
+      },
+      "2026-10-17": {
+        "stats": {
+          "Goals": [
+            2,
+            0
+          ],
+          "Shots": [
+            13,
+            8
+          ],
+          "On target": [
+            7,
+            3
+          ],
+          "Corners": [
+            7,
+            3
+          ],
+          "Yellow cards": [
+            3,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16215&path=msoc",
+        "scoring": [
+          "Lachlan Ladd (6) (Juan Pablo Escobar)",
+          "Lachlan Ladd (6) (Diego Gonzalo)"
+        ]
+      },
+      "2026-10-21": {
+        "stats": {
+          "Goals": [
+            1,
+            0
+          ],
+          "Shots": [
+            13,
+            4
+          ],
+          "On target": [
+            7,
+            4
+          ],
+          "Corners": [
+            4,
+            5
+          ],
+          "Yellow cards": [
+            0,
+            1
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16216&path=msoc",
+        "scoring": [
+          "Joey Loduca (3)"
+        ]
+      },
+      "2026-10-24": {
+        "stats": {
+          "Goals": [
+            0,
+            0
+          ],
+          "Shots": [
+            31,
+            3
+          ],
+          "On target": [
+            11,
+            2
+          ],
+          "Corners": [
+            10,
+            1
+          ],
+          "Yellow cards": [
+            0,
+            2
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16217&path=msoc",
+        "scoring": []
+      },
+      "2026-10-28": {
+        "stats": {
+          "Goals": [
+            3,
+            0
+          ],
+          "Shots": [
+            13,
+            9
+          ],
+          "On target": [
+            6,
+            6
+          ],
+          "Corners": [
+            3,
+            5
+          ],
+          "Yellow cards": [
+            3,
+            1
+          ],
+          "Red cards": [
+            0,
+            1
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16218&path=msoc",
+        "scoring": [
+          "Diego Gonzalo (4) (Filip Aniecko)",
+          "Steven Thomas (2) (Diego Gonzalo)",
+          "Nico Picha (8) (Ditar Useni)"
+        ]
+      },
+      "2026-11-01": {
+        "stats": {
+          "Goals": [
+            3,
+            1
+          ],
+          "Shots": [
+            21,
+            7
+          ],
+          "On target": [
+            5,
+            5
+          ],
+          "Corners": [
+            6,
+            10
+          ],
+          "Yellow cards": [
+            2,
+            4
+          ],
+          "Red cards": [
+            1,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16528&path=msoc",
+        "scoring": [
+          "Andrew Calderon (5) (Filip Aniecko)",
+          "Lachlan Ladd (7) (Diego Gonzalo)",
+          "Nico Picha (9)"
+        ]
+      },
+      "2026-11-04": {
+        "stats": {
+          "Goals": [
+            2,
+            1
+          ],
+          "Shots": [
+            9,
+            12
+          ],
+          "On target": [
+            6,
+            7
+          ],
+          "Corners": [
+            1,
+            3
+          ],
+          "Yellow cards": [
+            4,
+            0
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16531&path=msoc",
+        "scoring": [
+          "Andrew Calderon (6) (Lachlan Ladd)",
+          "Ditar Useni (2)"
+        ]
+      },
+      "2026-11-07": {
+        "stats": {
+          "Goals": [
+            2,
+            1
+          ],
+          "Shots": [
+            16,
+            12
+          ],
+          "On target": [
+            6,
+            6
+          ],
+          "Corners": [
+            7,
+            3
+          ],
+          "Yellow cards": [
+            1,
+            4
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16577&path=msoc",
+        "scoring": [
+          "Owen Pacetti (2) (Filip Aniecko , Nico Picha)",
+          "Lachlan Ladd (8) (Juan Pablo Escobar , Filip Aniecko)"
+        ]
+      },
+      "2026-11-14": {
+        "stats": {
+          "Goals": [
+            1,
+            0
+          ],
+          "Shots": [
+            10,
+            24
+          ],
+          "On target": [
+            5,
+            10
+          ],
+          "Corners": [
+            7,
+            9
+          ],
+          "Yellow cards": [
+            2,
+            3
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16579&path=msoc",
+        "scoring": [
+          "Jeremiah Shenouda (2) (Nico Picha , Ditar Useni)"
+        ]
+      },
+      "2026-11-15": {
+        "stats": {
+          "Goals": [
+            1,
+            3
+          ],
+          "Shots": [
+            17,
+            14
+          ],
+          "On target": [
+            8,
+            5
+          ],
+          "Corners": [
+            5,
+            5
+          ],
+          "Yellow cards": [
+            2,
+            3
+          ],
+          "Red cards": [
+            0,
+            0
+          ]
+        },
+        "source": "https://msoeraiders.com/boxscore.aspx?id=16599&path=msoc",
+        "scoring": [
+          "Filip Aniecko (2)"
+        ]
+      }
+    }
+  }
+}

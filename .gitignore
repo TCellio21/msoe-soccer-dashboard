@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.venv/
+
+.DS_Store
+
+results/*
+!results/api-*_stats.csv
+!results/evaluation.json
+!results/prediction-timings.txt
+!results/admin-usage.json

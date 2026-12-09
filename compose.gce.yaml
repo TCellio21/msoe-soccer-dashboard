@@ -1,0 +1,12 @@
+services:
+  api:
+    image: soccer-gce-app:v1
+    restart: unless-stopped
+  dashboard:
+    volumes:
+      - ./dashboard.py:/app/dashboard.py:ro
+      - ./results:/app/results:ro
+    image: soccer-gce-app:v1
+    restart: unless-stopped
+  db:
+    restart: unless-stopped

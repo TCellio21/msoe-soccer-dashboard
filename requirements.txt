@@ -1,0 +1,6 @@
+Flask>=3,<4
+gunicorn>=23,<27
+psycopg[binary]>=3.2,<4
+google-cloud-bigquery>=3,<4
+streamlit>=1.40,<2
+requests>=2.32,<3

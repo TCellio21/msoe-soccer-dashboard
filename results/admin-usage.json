@@ -1,0 +1,1 @@
+[{"calls":1768,"route":"/matches","status":200},{"calls":4,"route":"/matches/<match_id>/prediction","status":200},{"calls":1829,"route":"/seasons/<int:season>/statistics","status":200}]

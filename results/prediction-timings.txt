@@ -1,0 +1,6 @@
+{"match_id":"2026-09-11","win_probability":0.5302333257086336}
+ HTTP 200 2.113956s
+{"match_id":"2026-09-13","win_probability":0.5263456378360825}
+ HTTP 200 1.294297s
+{"match_id":"2026-11-15","win_probability":0.4376079264923574}
+ HTTP 200 0.856839s

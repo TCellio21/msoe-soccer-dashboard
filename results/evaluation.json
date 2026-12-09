@@ -1,0 +1,12 @@
+[[
+  {
+    "accuracy": "0.6521739130434783", 
+    "baseline_accuracy": "0.608695652173913", 
+    "baseline_log_loss": "0.6713015182573321", 
+    "log_loss": "0.6846205808948043", 
+    "sample_size": "23", 
+    "test_year": "2026", 
+    "training_win_rate": "0.5777777777777777"
+  }
+]
+]
